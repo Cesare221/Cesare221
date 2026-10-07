@@ -2,7 +2,7 @@
 
 # Cesar Augusto
 
-### Desenvolvedor Full Stack
+### Desenvolvedor
 
 Aplicações web completas, dashboards, automações, sistemas SaaS e produtos que conectam frontend, backend, banco de dados e deploy.
 
