@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="50" viewBox="0 0 880 50" role="img" aria-labelledby="t">
+<title id="t">Sobre: whoami</title>
+<style>@keyframes bl{50%{opacity:0}}.cur{animation:bl 1s steps(1) infinite}@media (prefers-reduced-motion:reduce){.cur{animation:none}}</style>
+
+<defs><clipPath id="line"><rect x="24" y="0" height="50" width="146.0">
+  <animate attributeName="width" dur="11s" repeatCount="indefinite" keyTimes="0.0000;0.0900;0.9300;1.0000" values="146.0;204.0;204.0;146.0"/></rect></clipPath></defs>
+<rect x=".5" y=".5" width="879" height="49" rx="10" fill="#11131b" stroke="#23273a"/>
+<rect x="0" y="12" width="4" height="26" rx="2" fill="#22d3ee"/>
+<g clip-path="url(#line)"><text x="24" y="31" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="15" xml:space="preserve"><tspan fill="#4ade80">cesar@github</tspan><tspan fill="#8b90a7">:</tspan><tspan fill="#22d3ee">~</tspan><tspan fill="#8b90a7">$ </tspan><tspan fill="#e6e7ee" font-weight="700">whoami</tspan></text></g>
+<rect class="cur" x="172.0" y="17" width="9" height="17" fill="#22d3ee">
+  <animate attributeName="x" dur="11s" repeatCount="indefinite" keyTimes="0.0000;0.0900;0.9300;1.0000" values="172.0;232.0;232.0;172.0"/></rect>
+<text x="858" y="30" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="600" fill="#8b90a7" text-anchor="end" letter-spacing="2">SOBRE</text>
+
+</svg>

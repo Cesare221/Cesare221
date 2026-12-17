@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="t">
+<title id="t">Obrigado pela visita</title>
+<style>@keyframes bl{50%{opacity:0}}.cur{animation:bl 1s steps(1) infinite}@media (prefers-reduced-motion:reduce){.cur{animation:none}}</style>
+
+<defs><linearGradient id="wave" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<path fill="url(#wave)" fill-opacity=".18" d="M0 70C200 30 400 110 600 70S1000 30 1200 70V150H0Z"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 70C200 30 400 110 600 70S1000 30 1200 70V150H0Z;M0 80C200 110 400 30 600 80S1000 110 1200 60V150H0Z;M0 70C200 30 400 110 600 70S1000 30 1200 70V150H0Z"/></path>
+<path fill="url(#wave)" fill-opacity=".35" d="M0 100C250 80 450 130 650 100S1000 80 1200 105V150H0Z"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 100C250 80 450 130 650 100S1000 80 1200 105V150H0Z;M0 105C250 125 450 85 650 108S1000 125 1200 95V150H0Z;M0 100C250 80 450 130 650 100S1000 80 1200 105V150H0Z"/></path>
+<path d="M421 30l5 5 9-10" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="446" y="35" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="14" xml:space="preserve"><tspan fill="#8b90a7">deploy concluído · </tspan><tspan fill="#e6e7ee" font-weight="700">obrigado pela visita</tspan></text>
+
+</svg>

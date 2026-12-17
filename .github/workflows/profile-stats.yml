@@ -1,0 +1,41 @@
+name: Atualizar estatísticas públicas do perfil
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 8 * * *"
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  update-profile-stats:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar o card com dados públicos
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_profile_stats.py
+
+      - name: Salvar alterações do card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/stats.svg profile/langs.svg profile/heatmap.svg profile/heatmap-3d.svg
+          if git diff --cached --quiet; then
+            echo "O card não teve alterações."
+          else
+            git commit -m "Atualiza estatísticas públicas do perfil"
+            git push
+          fi
