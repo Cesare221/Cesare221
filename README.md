@@ -1,153 +1,85 @@
 <div align="center">
-
-# Cesar Augusto
-
-### Desenvolvedor Full Stack
-
-Aplicações web completas, dashboards, automações, sistemas SaaS e produtos que conectam frontend, backend, banco de dados e deploy.
-
-[![Portfolio](https://img.shields.io/badge/Portfólio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://cesarddev.com.br/)
-[![GitHub](https://img.shields.io/badge/GitHub-Cesare221-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cesare221)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cesar_Augusto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/cdelmondes)
-[![Email](https://img.shields.io/badge/Email-cesard.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cesard.dev@gmail.com)
-
+  <img src="profile/header.svg" width="100%" alt="Cesar Delmondes, Full Stack Developer e estudante de Engenharia de Software. Marca CD com C branca e D violeta e frases animadas sobre os projetos que constrói." />
 </div>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/cdelmondes"><strong>LinkedIn</strong></a> ·
+  <a href="https://cesarddev.com.br/"><strong>Portfólio</strong></a> ·
+  <a href="mailto:cesard.dev@gmail.com"><strong>E-mail</strong></a> ·
+  <a href="https://github.com/Cesare221?tab=repositories"><strong>Repositórios</strong></a>
+</p>
 
-## Navegação
+## <img src="profile/title-about.svg" width="880" alt="Sobre" />
 
-- [Sobre mim](#sobre-mim)
-- [Stack principal](#stack-principal)
-- [Projetos em destaque](#projetos-em-destaque)
-- [Outros projetos relevantes](#outros-projetos-relevantes)
-- [Métricas do GitHub](#métricas-do-github)
-- [Resumo em inglês](#english-summary)
-- [Contato](#contato)
+<p align="center">
+  <img src="profile/about-card.svg" width="880" alt="Estudante de Engenharia de Software em transição da saúde para tecnologia. Foco em desenvolvimento Full Stack com Angular, .NET, Node.js e NestJS, em busca da primeira oportunidade profissional como desenvolvedor." />
+</p>
 
----
+## <img src="profile/title-projects.svg" width="880" alt="Projetos em destaque" />
 
-## Sobre mim
+<p align="center">
+  <a href="https://clinica-odonto-ashy.vercel.app/"><img src="profile/project-cliniarc.svg" width="880" alt="CliniArc: SaaS de gestão clínica com recepção, agenda, WhatsApp, prontuário e financeiro. Frontend na Vercel, API na Railway, MongoDB Atlas e Evolution API." /></a>
+</p>
 
-Sou desenvolvedor Full Stack com foco em **desenvolvimento web**, **dashboards**, **automações**, **sistemas SaaS** e aplicações que exigem integração entre **interface, regras de negócio, API, banco de dados e deploy**.
+<p align="center">
+  <a href="https://clinica-odonto-ashy.vercel.app/">Demonstração</a> ·
+  <a href="https://github.com/Cesare221/Odonto-clinic">Repositório</a>
+</p>
 
-Tenho interesse especial por projetos que resolvem problemas reais de operação, produtividade e organização de informação, seja em produtos de gestão, OCR, geração de documentos, sistemas internos ou ferramentas voltadas para fluxo de trabalho.
+<p align="center">
+  <a href="https://app.nexxofin.com.br/demo"><img src="profile/project-nexo.svg" width="880" alt="Nexo Finance: gestão financeira pessoal com Next.js, FastAPI, PostgreSQL e Redis, dashboards e assistente com revisão antes de salvar." /></a>
+</p>
 
-Hoje, meu foco está em construir soluções completas com boa base técnica, experiência clara para o usuário e estrutura preparada para evolução.
+<p align="center">
+  <a href="https://app.nexxofin.com.br/demo">Demonstração</a> ·
+  <a href="https://github.com/Cesare221/NEXO_Finance">Repositório</a>
+</p>
 
-> Se quiser ver os projetos organizados em contexto visual, acesse meu portfólio: [cesarddev.com.br](https://cesarddev.com.br/)
+<p align="center">
+  <a href="https://github.com/Cesare221/Sistema-de-notas-fiscais"><img src="profile/project-notas-fiscais.svg" width="880" alt="Sistema de Notas Fiscais: Angular e ASP.NET Core com serviços de faturamento e estoque, PostgreSQL, Docker, baixa transacional, idempotência, concorrência segura e testes automatizados." /></a>
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/Cesare221/Sistema-de-notas-fiscais">Repositório</a>
+</p>
 
-## Stack principal
+<p align="center"><sub>Outros projetos: <a href="https://github.com/Cesare221/Leitor_OCR">Leitor Seguro OCR</a> · <a href="https://github.com/Cesare221/DOCGEN_PROJECT">DOCGEN</a> · <a href="https://github.com/Cesare221/bolao">Bolão</a> · <a href="https://github.com/Cesare221/MemoryCard">MemoryCard</a> · <a href="https://github.com/Cesare221/Roulette">Roulette</a></sub></p>
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
-![Vite](https://img.shields.io/badge/Vite-111827?style=flat-square&logo=vite&logoColor=646CFF)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111827?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![React Router](https://img.shields.io/badge/React_Router-111827?style=flat-square&logo=reactrouter&logoColor=CA4245)
+## <img src="profile/title-stack.svg" width="880" alt="Tecnologias" />
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=node.js&logoColor=5FA04E)
-![Express](https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB)
-![Flask](https://img.shields.io/badge/Flask-111827?style=flat-square&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-111827?style=flat-square&logo=fastapi&logoColor=00C7B7)
+<p align="center">
+  <img src="profile/stack.svg" width="880" alt="Frontend: Angular, TypeScript, React, HTML e CSS. Backend: C#/.NET, Node.js, NestJS e FastAPI. Bancos de dados: PostgreSQL, MongoDB e Redis. Qualidade: Playwright, Vitest e xUnit. Infraestrutura e deploy: Docker, Git, GitHub Actions, Vercel e Railway." />
+</p>
 
-### Banco de dados e persistência
-![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb&logoColor=47A248)
-![Supabase](https://img.shields.io/badge/Supabase-111827?style=flat-square&logo=supabase&logoColor=3ECF8E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Firestore](https://img.shields.io/badge/Firestore-111827?style=flat-square&logo=firebase&logoColor=FFCA28)
+## <img src="profile/title-activity.svg" width="880" alt="Atividade" />
 
-### OCR, automação e documentos
-![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-111827?style=flat-square&logo=googlechrome&logoColor=white)
-![Google Document AI](https://img.shields.io/badge/Document_AI-111827?style=flat-square&logo=googlecloud&logoColor=4285F4)
-![Gemini](https://img.shields.io/badge/Gemini-111827?style=flat-square&logo=google&logoColor=8E75FF)
-![PyMuPDF](https://img.shields.io/badge/PyMuPDF-111827?style=flat-square&logo=adobeacrobatreader&logoColor=white)
-![openpyxl](https://img.shields.io/badge/openpyxl-111827?style=flat-square&logo=microsoftexcel&logoColor=1D6F42)
-![docxtpl](https://img.shields.io/badge/docxtpl-111827?style=flat-square&logo=microsoftword&logoColor=2B579A)
+<p align="center">
+  <img src="profile/stats.svg" width="880" alt="Resumo de contribuições no último ano, dias ativos, maior sequência e repositórios públicos." />
+</p>
+<p align="center">
+  <img src="profile/langs.svg" width="880" alt="Linguagens mais usadas nos repositórios públicos." />
+</p>
+<p align="center">
+  <img src="profile/heatmap.svg" width="880" alt="Contribuições no último ano em formato de calendário." />
+</p>
+<p align="center">
+  <img src="profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D: a altura de cada dia indica a quantidade de contribuições." />
+</p>
 
-### Ferramentas e deploy
-![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED)
-![Vercel](https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white)
-![Fly.io](https://img.shields.io/badge/Fly.io-111827?style=flat-square&logo=flydotio&logoColor=8B5CF6)
-![Railway](https://img.shields.io/badge/Railway-111827?style=flat-square&logo=railway&logoColor=white)
+<p align="center"><sub>Cards gerados por <code>scripts/update_profile_stats.py</code> e atualizados por GitHub Actions uma vez ao dia. Repositórios e linguagens consideram apenas projetos públicos próprios, sem forks; as contribuições seguem o calendário público do perfil.</sub></p>
 
----
-
-## Projetos em destaque
-
-| Projeto | Descrição | Tecnologias | Status | Links |
-|---|---|---|---|---|
-| **Odonto-clinic** | Sistema web para clínica odontológica com foco em organização de pacientes, agenda, confirmação, atendimento e gestão interna. Projeto de portfólio com proposta de SaaS para gestão clínica. | React, Vite, Express, MongoDB, Mongoose, Axios, Tailwind CSS, JWT | Em evolução | [Repositório](https://github.com/Cesare221/Odonto-clinic) · [Demo](https://clinica-odonto-ashy.vercel.app/) |
-| **Leitor_OCR** | Aplicação de OCR para leitura e extração de dados de listas, documentos, PDFs e imagens, com foco em automação, produtividade e processamento estruturado de arquivos. | Python, OCR, Gemini, Document AI, PyMuPDF, openpyxl, Firestore, Google Cloud Storage | Publicado | [Repositório](https://github.com/Cesare221/Leitor_OCR) · [Demo](https://leitor-ocr.fly.dev/) |
-| **DOCGEN_PROJECT** | Sistema de geração automatizada de documentos para fluxos repetitivos, útil para extração de dados, preenchimento de templates e produção padronizada de arquivos e relatórios. | Python, Flask, Tesseract OCR, PyMuPDF, python-docx, docxtpl, Google Drive API | Publicado | [Repositório](https://github.com/Cesare221/DOCGEN_PROJECT) · [Demo](https://advocacia-pipeline-main.fly.dev) |
-| **Cursoemvideo_Python** | Repositório de estudos e exercícios em Python, mostrando evolução prática, base lógica e consistência no aprendizado da linguagem. | Python | Estudos | [Repositório](https://github.com/Cesare221/Cursoemvideo_Python) |
-
----
-
-## Outros projetos relevantes
-
-| Projeto | Descrição | Tecnologias | Status | Links |
-|---|---|---|---|---|
-| **Bolão UCT** | Plataforma para centralizar palpites, jogos, placares e ranking em tempo real, com foco em experiência clara e atualização confiável. | React, Vite, Supabase, React Router | Publicado | [Repositório](https://github.com/Cesare221/bolao) · [Demo](https://bolaohemo.vercel.app/) |
-| **MemoryDepo** | Aplicação para organização pessoal de ideias, links e referências, com captura rápida, busca e estrutura pensada para uso recorrente. | React, Vite, armazenamento local no navegador | Publicado | [Repositório](https://github.com/Cesare221/MemoryCard) · [Demo](https://memorycard-gold.vercel.app/) |
-| **Life Dashboard** | Painel pessoal para hábitos, sono, água, passos, despesas e memória diária, com foco em leitura rápida e organização de informação. | React, Vite, dashboard pessoal, persistência local | Publicado | [Repositório](https://github.com/Cesare221/Life_control_dashboard) · [Demo](https://meu-painel-pessoal.fly.dev/) |
-| **Roulette** | Aplicação interativa para tomada de decisão com roleta, presets, histórico e foco em microinterações e experiência visual. | React, Vite, Vitest, UI interativa | Publicado | [Repositório](https://github.com/Cesare221/Roulette) · [Demo](https://roulette-beta-eight.vercel.app/) |
-| **Meu Portfólio** | Portfólio pessoal com foco em apresentação profissional, storytelling de projetos e navegação visual moderna. | React, Vite, GSAP, Tailwind CSS | Publicado | [Site](https://cesarddev.com.br/) |
-
----
-
-## Métricas do GitHub
+## <img src="profile/title-contact.svg" width="880" alt="Contato" />
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Cesare221&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cesare221&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+*Aberto à minha primeira oportunidade profissional em desenvolvimento Full Stack.*
 
-</div>
+<a href="https://www.linkedin.com/in/cdelmondes">LinkedIn</a> ·
+<a href="https://cesarddev.com.br/">Portfólio</a> ·
+<a href="mailto:cesard.dev@gmail.com">E-mail</a>
 
-<div align="center">
+<br/><br/>
 
-<img height="170" src="https://streak-stats.demolab.com?user=Cesare221&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="profile/footer.svg" width="100%" alt="Obrigado pela visita." />
 
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Cesare221&theme=tokyonight&no-frame=true&margin-w=10&margin-h=10&row=1&column=6" alt="GitHub Trophy" />
-
-</div>
-
----
-
-## English summary
-
-**Full Stack Developer** focused on web applications, dashboards, automation, SaaS systems and complete products connecting frontend, backend, database and deployment.
-
-My work is centered on building practical solutions for real-world workflows, especially in management systems, document automation, OCR pipelines and structured web products.
-
-Portfolio: [https://cesarddev.com.br/](https://cesarddev.com.br/)  
-GitHub: [https://github.com/Cesare221](https://github.com/Cesare221)
-
----
-
-## Contato
-
-- Portfólio: [https://cesarddev.com.br/](https://cesarddev.com.br/)
-- GitHub: [https://github.com/Cesare221](https://github.com/Cesare221)
-- LinkedIn: [https://linkedin.com/in/cdelmondes](https://linkedin.com/in/cdelmondes)
-- E-mail: [cesard.dev@gmail.com](mailto:cesard.dev@gmail.com)
-
-Se você quiser conversar sobre oportunidades, freelas, projetos ou colaborações, fico à disposição.
-
----
-
-<div align="center">
-  <sub>README pensado para apresentar perfil técnico, clareza de projetos e posicionamento profissional.</sub>
 </div>
