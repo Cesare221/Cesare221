@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-labelledby="t">
-<title id="t">939 contribuições no último ano</title>
+<title id="t">942 contribuições no último ano</title>
 <style>@keyframes bl{50%{opacity:0}}.cur{animation:bl 1s steps(1) infinite}@media (prefers-reduced-motion:reduce){.cur{animation:none}}</style>
 <rect x=".5" y=".5" width="879" height="199" rx="12" fill="#11131b" stroke="#23273a"/>
 <text x="24" y="38" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#a78bfa" text-anchor="start" letter-spacing="2">CONTRIBUIÇÕES NO ÚLTIMO ANO</text>
-<text x="856" y="38" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12.5"><tspan fill="#e6e7ee" font-weight="700">939</tspan><tspan fill="#8b90a7"> contribuições</tspan></text>
+<text x="856" y="38" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12.5"><tspan fill="#e6e7ee" font-weight="700">942</tspan><tspan fill="#8b90a7"> contribuições</tspan></text>
 <text x="52" y="56" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11" font-weight="400" fill="#8b90a7" text-anchor="start" >dez</text>
 <rect x="52" y="66" width="12" height="12" rx="3" fill="#1b1f2e"/>
 <rect x="52" y="81" width="12" height="12" rx="3" fill="#1b1f2e"/>
@@ -384,7 +384,8 @@
 <rect x="832" y="81" width="12" height="12" rx="3" fill="#1b1f2e"/>
 <rect x="832" y="96" width="12" height="12" rx="3" fill="#1b1f2e"/>
 <rect x="832" y="111" width="12" height="12" rx="3" fill="#1b1f2e"/>
-<rect x="832" y="126" width="12" height="12" rx="3" fill="#1b1f2e"/>
+<rect x="832" y="126" width="12" height="12" rx="3" fill="#3b2a6b"/>
+<rect x="832" y="141" width="12" height="12" rx="3" fill="#1b1f2e"/>
 <text x="42" y="91" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#8b90a7" text-anchor="end" >seg</text>
 <text x="42" y="121" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#8b90a7" text-anchor="end" >qua</text>
 <text x="42" y="151" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#8b90a7" text-anchor="end" >sex</text>
