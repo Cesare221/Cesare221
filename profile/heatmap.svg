@@ -385,6 +385,7 @@
 <rect x="832" y="81" width="12" height="12" rx="3" fill="#1b1f2e"/>
 <rect x="832" y="96" width="12" height="12" rx="3" fill="#1b1f2e"/>
 <rect x="832" y="111" width="12" height="12" rx="3" fill="#1b1f2e"/>
+<rect x="832" y="126" width="12" height="12" rx="3" fill="#1b1f2e"/>
 <text x="42" y="91" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#8b90a7" text-anchor="end" >seg</text>
 <text x="42" y="121" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#8b90a7" text-anchor="end" >qua</text>
 <text x="42" y="151" font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" font-weight="400" fill="#8b90a7" text-anchor="end" >sex</text>
